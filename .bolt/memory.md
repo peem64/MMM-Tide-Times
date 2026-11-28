@@ -11,17 +11,17 @@
 
 ## Visual design & UX direction
 
-- Demo page uses a grey background with white text for readability.
-- Previous background was dark grey; adjusted to a lighter grey per user request.
+- Page background is dark grey; white text used for readability.
+- The "tide module" is contained in a `.mirror-frame` element; its background was changed from black to grey.
 - Color palette is currently monochrome (greys + white).
 
 ## Decisions, constraints & rationale
 
-- Background color changed from dark grey to grey per user request.
-- White text retained; confirmed it remains legible against the grey background.
+- Tide module (`.mirror-frame`) background changed from black to grey per user request.
+- Page background reverted to its original dark grey after a prior misunderstanding where the page background was changed instead of the tide module.
 - Build succeeded with no issues after the change.
 
 ## Open questions & assumptions
 
-- Exact desired shade of grey is unspecified; user may request further adjustment.
-- No `.bolt/prompt` authoritative instructions present; all context is inferred from this turn.
+- Exact desired shade of grey for the tide module is unspecified; user may request further adjustment.
+- No `.bolt/prompt` authoritative instructions present; all context is inferred from turns.
