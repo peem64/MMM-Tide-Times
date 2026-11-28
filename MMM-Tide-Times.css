@@ -2,6 +2,9 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
+  background: #404040;
+  padding: 40px 48px;
+  border-radius: 12px;
 }
 
 .tides-header {
